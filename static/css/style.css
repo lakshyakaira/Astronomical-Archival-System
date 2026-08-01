@@ -1,0 +1,654 @@
+/* =========================================
+   ARIES - Astronomical Archival System
+   style.css
+   Part 1
+========================================= */
+
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+}
+
+body{
+
+    font-family:Arial, Helvetica, sans-serif;
+
+    background:#08121f;
+
+    color:#ffffff;
+
+    line-height:1.6;
+
+}
+
+/* ================= HEADER ================= */
+
+header{
+
+    background:#0d1b2a;
+
+    text-align:center;
+
+    padding:25px;
+
+    border-bottom:3px solid #00d4ff;
+
+}
+
+header h1{
+
+    color:#00d4ff;
+
+    font-size:42px;
+
+    margin-bottom:10px;
+
+}
+
+header p{
+
+    color:#cccccc;
+
+    font-size:18px;
+
+}
+
+/* ================= NAVIGATION ================= */
+
+nav{
+
+    background:#13293d;
+
+    display:flex;
+
+    justify-content:center;
+
+    flex-wrap:wrap;
+
+    padding:15px;
+
+}
+
+nav a{
+
+    text-decoration:none;
+
+    color:white;
+
+    margin:10px 18px;
+
+    font-size:18px;
+
+    font-weight:bold;
+
+    transition:0.3s;
+
+}
+
+nav a:hover{
+
+    color:#00d4ff;
+
+}
+
+/* ================= MAIN CONTAINER ================= */
+
+.container{
+
+    width:90%;
+
+    max-width:1200px;
+
+    margin:auto;
+
+    padding:40px 0;
+
+}
+
+/* ================= CARD ================= */
+
+.card{
+
+    background:#13293d;
+
+    border-radius:15px;
+
+    padding:30px;
+
+    margin-bottom:30px;
+
+    box-shadow:0 0 15px rgba(0,212,255,0.2);
+
+}
+
+.card h2{
+
+    color:#00d4ff;
+
+    margin-bottom:20px;
+
+}
+
+.card h3{
+
+    margin-top:20px;
+
+    margin-bottom:10px;
+
+    color:#ffffff;
+
+}
+
+.card p{
+
+    margin-bottom:15px;
+
+}
+
+/* ================= BUTTONS ================= */
+
+button{
+
+    background:#00d4ff;
+
+    color:black;
+
+    border:none;
+
+    padding:12px 22px;
+
+    font-size:16px;
+
+    font-weight:bold;
+
+    border-radius:8px;
+
+    cursor:pointer;
+
+    transition:0.3s;
+
+    margin-top:10px;
+
+}
+
+button:hover{
+
+    background:white;
+
+    transform:scale(1.05);
+
+}
+
+/* ================= LINKS ================= */
+
+a{
+
+    color:#00d4ff;
+
+}
+
+a:hover{
+
+    color:white;
+
+}
+
+/* ================= TABLE ================= */
+
+table{
+
+    width:100%;
+
+    border-collapse:collapse;
+
+    margin-top:20px;
+
+    background:#0d1b2a;
+
+}
+
+table th{
+
+    background:#00d4ff;
+
+    color:black;
+
+    padding:15px;
+
+    font-size:17px;
+
+}
+
+table td{
+
+    padding:14px;
+
+    border:1px solid #2d4c66;
+
+    text-align:center;
+
+}
+
+table tr:nth-child(even){
+
+    background:#10263a;
+
+}
+
+table tr:hover{
+
+    background:#18344f;
+
+}
+
+/* ================= FORM ================= */
+
+form{
+
+    margin-top:20px;
+
+}
+
+label{
+
+    font-size:17px;
+
+    font-weight:bold;
+
+}
+
+input[type=text],
+input[type=date],
+input[type=time],
+input[type=file],
+textarea{
+
+    width:100%;
+
+    padding:12px;
+
+    margin-top:8px;
+
+    margin-bottom:20px;
+
+    border-radius:8px;
+
+    border:1px solid #00d4ff;
+
+    background:#10263a;
+
+    color:white;
+
+    font-size:16px;
+
+}
+input[type=time]::-webkit-calendar-picker-indicator{
+
+    filter:invert(1);
+
+    cursor:pointer;
+
+}
+
+textarea{
+
+    resize:vertical;
+
+}
+
+input:focus,
+textarea:focus{
+
+    outline:none;
+
+    border:2px solid white;
+
+}
+
+/* ================= LISTS ================= */
+
+ul{
+
+    margin-left:25px;
+
+    margin-top:10px;
+
+}
+
+ol{
+
+    margin-left:25px;
+
+    margin-top:10px;
+
+}
+
+li{
+
+    margin-bottom:10px;
+
+}
+/* ================= IMAGE STYLING ================= */
+
+img{
+
+    max-width:100%;
+
+    height:auto;
+
+    border-radius:10px;
+
+    border:3px solid #00d4ff;
+
+    margin-top:15px;
+
+}
+
+/* ================= FOOTER ================= */
+
+footer{
+
+    background:#0d1b2a;
+
+    text-align:center;
+
+    color:#cccccc;
+
+    padding:20px;
+
+    margin-top:50px;
+
+    border-top:3px solid #00d4ff;
+
+}
+
+/* ================= HEADINGS ================= */
+
+h1,h2,h3{
+
+    font-weight:bold;
+
+}
+
+h2{
+
+    margin-bottom:20px;
+
+}
+
+/* ================= INPUT PLACEHOLDER ================= */
+
+input::placeholder,
+textarea::placeholder{
+
+    color:#bbbbbb;
+
+}
+
+/* ================= FILE INPUT ================= */
+
+input[type=file]{
+
+    padding:10px;
+
+}
+
+/* ================= TABLE RESPONSIVE ================= */
+
+table{
+
+    overflow-x:auto;
+
+}
+
+/* ================= SEARCH BOX ================= */
+
+.search-box{
+
+    width:100%;
+
+    padding:15px;
+
+    border-radius:8px;
+
+}
+
+/* ================= BUTTON GROUP ================= */
+
+.button-group{
+
+    display:flex;
+
+    gap:15px;
+
+    flex-wrap:wrap;
+
+}
+
+/* ================= SUCCESS MESSAGE ================= */
+
+.success{
+
+    background:#155724;
+
+    color:white;
+
+    padding:15px;
+
+    border-radius:8px;
+
+    margin-bottom:20px;
+
+}
+
+/* ================= ERROR MESSAGE ================= */
+
+.error{
+
+    background:#721c24;
+
+    color:white;
+
+    padding:15px;
+
+    border-radius:8px;
+
+    margin-bottom:20px;
+
+}
+
+/* ================= HOVER EFFECT ================= */
+
+.card:hover{
+
+    transform:translateY(-3px);
+
+    transition:0.3s;
+
+}
+
+/* ================= SCROLLBAR ================= */
+
+::-webkit-scrollbar{
+
+    width:10px;
+
+}
+
+::-webkit-scrollbar-track{
+
+    background:#08121f;
+
+}
+
+::-webkit-scrollbar-thumb{
+
+    background:#00d4ff;
+
+    border-radius:10px;
+
+}
+
+/* ================= MOBILE RESPONSIVE ================= */
+
+@media(max-width:900px){
+
+.container{
+
+    width:95%;
+
+}
+
+table{
+
+    font-size:14px;
+
+}
+
+header h1{
+
+    font-size:32px;
+
+}
+
+nav{
+
+    flex-direction:column;
+
+}
+
+nav a{
+
+    margin:8px;
+
+}
+
+button{
+
+    width:100%;
+
+}
+
+}
+
+@media(max-width:600px){
+
+header h1{
+
+    font-size:28px;
+
+}
+
+header p{
+
+    font-size:15px;
+
+}
+
+.card{
+
+    padding:20px;
+
+}
+
+table th,
+table td{
+
+    padding:8px;
+
+    font-size:13px;
+
+}
+
+}
+
+/* ================= ANIMATIONS ================= */
+
+button{
+
+    transition:all 0.3s ease;
+
+}
+
+input,
+textarea{
+
+    transition:0.3s ease;
+
+}
+
+.card{
+
+    transition:0.3s ease;
+
+}
+
+/* ================= OBSERVATION IMAGE ================= */
+
+.observation-image{
+
+    width:450px;
+
+    max-width:100%;
+
+    display:block;
+
+    margin:auto;
+
+}
+
+/* ================= FORM BUTTONS ================= */
+
+form button{
+
+    margin-right:10px;
+
+}
+
+/* ================= TABLE HEADER ================= */
+
+th{
+
+    letter-spacing:0.5px;
+
+}
+
+/* ================= CARD PARAGRAPH ================= */
+
+.card p{
+
+    text-align:justify;
+
+}
+/* ===========================
+   Dropdown (Select) Styling
+=========================== */
+
+select {
+    width: 100%;
+    padding: 12px;
+    margin-top: 8px;
+    margin-bottom: 15px;
+    border: 1px solid #ccc;
+    border-radius: 6px;
+    font-size: 16px;
+    font-family: inherit;
+    background-color: #fff;
+    color: #333;
+    cursor: pointer;
+    box-sizing: border-box;
+    transition: border-color 0.3s ease, box-shadow 0.3s ease;
+}
+
+select:focus {
+    outline: none;
+    border-color: #1e90ff;
+    box-shadow: 0 0 5px rgba(30, 144, 255, 0.4);
+}
+
+select option {
+    font-size: 16px;
+}
+
+/* ================= END OF FILE ================= */

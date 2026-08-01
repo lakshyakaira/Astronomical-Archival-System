@@ -1,0 +1,195 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+
+    <meta charset="UTF-8">
+
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Upload Observation - ARIES</title>
+
+    <link rel="icon"
+          type="image/png"
+          href="{{ url_for('static', filename='images/logo.png') }}">
+
+    <link rel="stylesheet"
+          href="{{ url_for('static', filename='css/style.css') }}">
+
+</head>
+
+<body>
+
+<header>
+
+    <div class="logo-container">
+
+        <img src="{{ url_for('static', filename='images/logo.png') }}"
+             alt="ARIES Logo"
+             class="logo">
+
+        <div class="title">
+
+            <h1>ARIES</h1>
+
+            <p>Astronomical Archival System</p>
+
+        </div>
+
+    </div>
+
+</header>
+
+<nav>
+
+    <a href="{{ url_for('home') }}">Home</a>
+
+    <a href="{{ url_for('upload') }}">Upload</a>
+
+    <a href="{{ url_for('archive') }}">Archive</a>
+
+    <a href="{{ url_for('search') }}">Search</a>
+
+    <a href="{{ url_for('about') }}">About</a>
+
+</nav>
+
+<div class="container">
+
+    <div class="card">
+
+        <h2>Upload Astronomical Observation</h2>
+
+        <form action="{{ url_for('upload') }}"
+              method="POST"
+              enctype="multipart/form-data">
+
+            <label><strong>Object Name</strong></label>
+
+            <input
+                type="text"
+                name="object"
+                placeholder="e.g. Mars, Jupiter, Orion Nebula"
+                required>
+
+            <br><br>
+
+            <label><strong>Observation Date</strong></label>
+
+<input
+    type="date"
+    name="date"
+    required>
+
+<br><br>
+
+<label><strong>Observation Time</strong></label>
+
+<input
+    type="time"
+    name="time"
+    required>
+
+<br><br>
+
+            <label><strong>Observer Name</strong></label>
+
+            <input
+                type="text"
+                id="observer"
+                name="observer"
+                placeholder="Enter observer name"
+                pattern="[A-Za-z ]+"
+                title="Observer name should contain only alphabets and spaces."
+                autocomplete="off"
+                required>
+
+            <br><br>
+
+            <label><strong>Telescope Used</strong></label>
+
+<select name="telescope" required>
+
+    <option value="">-- Select Telescope --</option>
+
+    <option value="The 1.3-metre Devasthal Fast Optical Telescope (DFOT)">
+        The 1.3-metre Devasthal Fast Optical Telescope (DFOT)
+    </option>
+
+    <option value="The 3.6-metre Devasthal Optical Telescope (DOT)">
+        The 3.6-metre Devasthal Optical Telescope (DOT)
+    </option>
+
+</select>
+
+<br><br>
+
+            <label><strong>Observation Location</strong></label>
+
+<input
+    type="text"
+    name="location"
+    value="Devasthal, Uttarakhand"
+    readonly>
+
+<br><br>
+
+            <label><strong>Description</strong></label>
+
+            <textarea
+                name="description"
+                rows="6"
+                placeholder="Write observation details..."
+                required></textarea>
+
+            <br><br>
+
+            <label><strong>Upload Image</strong></label>
+
+            <input
+                type="file"
+                name="image"
+                accept="image/*"
+                required>
+
+            <br><br>
+
+            <button type="submit">
+
+                Submit Observation
+
+            </button>
+
+        </form>
+
+    </div>
+
+</div>
+
+<footer>
+
+    <p>
+
+        © 2026 ARIES – Astronomical Archival System
+
+    </p>
+
+    <p>
+
+        Developed using Python, Flask, HTML, CSS, JavaScript and SQLite.
+
+    </p>
+
+</footer>
+
+<script src="{{ url_for('static', filename='js/script.js') }}"></script>
+
+<script>
+document.getElementById("observer").addEventListener("input", function () {
+    this.value = this.value.replace(/[^A-Za-z ]/g, "");
+});
+</script>
+
+</body>
+
+</html>
